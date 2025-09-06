@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- boot strap -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- main style -->
+    <link rel="stylesheet" href="./css/signUp.css" />
+    <!-- media -->
+    <link rel="stylesheet" href="./css/media.css" />
+
+    <title>Signup</title>
+  </head>
+
+  <body>
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div
+            class="inner w-75 mx-auto d-flex justify-content-center align-items-center flex-column p-5 shadow-lg">
+            <h1>Smart Login System</h1>
+            <input onclick="validateName()" type="text"
+              class="form-control w-100 my-3 p-2"
+              id="exampleInputName" aria-describedby="emailHelp"
+              placeholder="Enter Your name" />
+            <input onclick="validateEmail()" type="email"
+              class="form-control w-100 my-3 p-2"
+              id="exampleInputEmail" aria-describedby="emailHelp"
+              placeholder="Enter Your email" />
+            <input onclick="validatePassword()" type="password"
+              class="form-control w-100 my-3 p-2"
+              id="exampleInputPassword"
+              aria-describedby="emailHelp" placeholder="Enter Your password" />
+            <p class="text-success m-3 d-none" id="alertMsg"></p>
+            <button id="validateBtn" type="button"
+              class="btn btn-outline-info text-center w-100">
+              Sign Up
+            </button>
+
+            <p class="m-3">
+              You have an account? <a href="./html/signIn.html">Signin</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- bootstrap js -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- main js -->
+    <script src="./js/signUp.js"></script>
+  </body>
+
+</html>

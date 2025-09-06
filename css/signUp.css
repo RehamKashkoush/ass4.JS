@@ -1,0 +1,41 @@
+body {
+  background-color: #24353f;
+  height: 100vh;
+}
+.inner {
+  background-color: #24353f;
+}
+input {
+  background-color: #24353f !important;
+  border-color: #eeeeee;
+  color: white !important;
+}
+h1,
+button {
+  color: #17a2b8;
+}
+button:hover {
+  color: white !important;
+}
+p,
+a {
+  color: white;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+input::placeholder {
+  color: #6c757d;
+  opacity: 1;
+}
+
+#exampleInputEmail::placeholder {
+  color: #999;
+}
+#exampleInputPassword::placeholder {
+  color: #999;
+}
+#exampleInputName::placeholder {
+  color: #aaa;
+}
